@@ -1,0 +1,24 @@
+[project]
+name = "mathpaper"
+version = "0.1.0"
+description = "Local offline math paper generator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "MathPaper"}]
+dependencies = [
+  "pyyaml>=6.0",
+  "sympy>=1.12",
+  "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+
+[project.scripts]
+mathpaper = "mathpaper.cli:main"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
